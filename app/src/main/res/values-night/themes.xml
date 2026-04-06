@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.FinanceCompanion" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#66BB6A</item>
+        <item name="colorSecondary">#00BFA5</item>
+    </style>
+</resources>
